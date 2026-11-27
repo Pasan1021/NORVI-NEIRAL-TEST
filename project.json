@@ -1,0 +1,12 @@
+{
+  "userId": "u_9a0c3bda1c0a0626",
+  "projectId": "norvi-neiral-test-ad40b793",
+  "name": "NORVI-NEIRAL-TEST",
+  "board": {
+    "fqbn": "esp32:esp32:esp32s3"
+  },
+  "selections": null,
+  "serial": null,
+  "createdAt": "2026-11-27T04:34:23.747Z",
+  "updatedAt": "2026-11-27T04:34:23.747Z"
+}
